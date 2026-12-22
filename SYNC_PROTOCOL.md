@@ -1,0 +1,3 @@
+# Smart Sync v1.0
+Mỗi lượt có giá trị lâu dài: ghi bản tóm tắt có cấu trúc vào sessions nếu phù hợp quyền riêng tư; lưu bài giảng và ví dụ chi tiết vào lessons; cập nhật KNOWLEDGE, CURRENT_STATE, BACKLOG, DECISIONS, STUDENT_PROFILE hoặc PROJECTS khi có thay đổi tương ứng. Code lưu ở repo dự án, tham chiếu commit trong đánh giá. Không cần ghi lượt xã giao hoặc lặp lại. Full Archive chỉ theo yêu cầu.
+Bản ghi gồm ngày, AI, chủ đề, câu hỏi cốt lõi, câu trả lời cốt lõi, quyết định, bằng chứng, bước tiếp theo. Dùng tên phiên duy nhất, đọc bản mới nhất trước khi sửa; nếu xung đột thì đọc lại và hợp nhất. Báo kết quả ghi thực tế. Nếu không có quyền ghi, cung cấp bản cập nhật thủ công. Không lưu nhật ký cá nhân chi tiết trên repo public.
