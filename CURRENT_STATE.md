@@ -3,3 +3,7 @@ Cập nhật: 2026-12-22
 Giai đoạn: Python căn bản. Nội dung đã giới thiệu: thuật toán, thực thi tuần tự, print(), biến, phép gán, int/float/str/bool, type(). Chưa xác nhận mức thành thạo.
 Nhiệm vụ tiếp theo: TASK-001 — khởi tạo nhân vật RPG, sau đó review mã nguồn. Repo Project-RPG chưa xác nhận.
 Hệ thống lưu trữ: AI-Learning-Hub đã khởi tạo. Cần thử chuyển ngữ cảnh sang AI khác.
+
+## Cập nhật phương pháp 2026-12-23 (ưu tiên hơn quy tắc gợi ý trước lời giải cũ)
+Dạy theo mẫu hoàn chỉnh có thể chạy ngay: hiểu yêu cầu → xem code mẫu → phân tích từng dòng và luồng thực thi → sao chép/tự gõ và chạy → sửa đổi nhỏ → tự triển khai dần. Không yêu cầu tự viết từ đề bài khi chưa có mẫu cú pháp và thuật toán tương ứng. Học kiến thức ngay trong Project-RPG, không quay lại giáo trình rời rạc từ đầu. Đánh giá độc lập sau khi đã thực hành đủ. Khi khôi phục chat, đọc cả LEARNING_GOALS.md.
+TASK-001: đã cung cấp mẫu hoàn chỉnh, bước tiếp theo chạy mẫu và sửa đổi nhỏ; chưa xác nhận kết quả.
