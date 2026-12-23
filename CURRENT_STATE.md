@@ -10,3 +10,6 @@ TASK-001: đã cung cấp mẫu hoàn chỉnh, bước tiếp theo chạy mẫu 
 
 ## 2026-12-23 — Tiến độ mới nhất
 TASK-001: chức năng hiển thị đã có kết quả chạy; kiểm tra type(), Git và review mã nguồn còn mở. TASK-002: đã giới thiệu input(), int(), float() và cung cấp mẫu tại lessons/002-character-creation.md. Tiếp theo chạy mẫu và biến đổi damage, speed. Chưa đánh giá thành thạo.
+
+## Tiến độ mới nhất — TASK-003
+TASK-002 đã chạy chức năng nhập và hiển thị; quiz 4/4; nhập damage/speed và Git chưa xác nhận. TASK-003 bắt đầu: đọc lessons/003-damage-calculator.md, nối mẫu tấn công vào chương trình hiện tại, chạy và sửa đổi. Chưa xác nhận kết quả TASK-003.
