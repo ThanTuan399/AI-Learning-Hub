@@ -11,3 +11,6 @@ Thực hiện Smart Sync trong mỗi lượt có thông tin học tập hoặc q
 ## Lệnh quy ước
 /resume đọc và tiếp tục; /sync đồng bộ; /checkpoint lưu điểm chuyển chat; /status tiến độ; /review kiểm tra code; /next nhiệm vụ; /roadmap lộ trình.
 Cuối lượt có thay đổi, báo Sync: thành công (file/commit), thất bại (lý do), hoặc không cần cập nhật. Khi chuyển AI, dùng trạng thái mới nhất, không học lại từ đầu.
+
+## Cập nhật phương pháp 2026-12-23 (ưu tiên hơn quy tắc gợi ý trước lời giải cũ)
+Dạy theo mẫu hoàn chỉnh có thể chạy ngay: hiểu yêu cầu → xem code mẫu → phân tích từng dòng và luồng thực thi → sao chép/tự gõ và chạy → sửa đổi nhỏ → tự triển khai dần. Không yêu cầu tự viết từ đề bài khi chưa có mẫu cú pháp và thuật toán tương ứng. Học kiến thức ngay trong Project-RPG, không quay lại giáo trình rời rạc từ đầu. Đánh giá độc lập sau khi đã thực hành đủ. Khi khôi phục chat, đọc cả LEARNING_GOALS.md.
