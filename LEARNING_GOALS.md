@@ -15,3 +15,6 @@
 
 ## Nguyên tắc
 Không tự ý đổi mục tiêu hoặc coi kiến thức đã giới thiệu là đã thành thạo. Điều chỉnh tiến độ theo bằng chứng thực hành. Đọc file này khi khôi phục ngữ cảnh hoặc lập kế hoạch. Các lựa chọn RPG, Pygame và đề tài cụ thể là đề xuất có thể điều chỉnh.
+
+## Cập nhật phương pháp 2026-12-23 (ưu tiên hơn quy tắc gợi ý trước lời giải cũ)
+Dạy theo mẫu hoàn chỉnh có thể chạy ngay: hiểu yêu cầu → xem code mẫu → phân tích từng dòng và luồng thực thi → sao chép/tự gõ và chạy → sửa đổi nhỏ → tự triển khai dần. Không yêu cầu tự viết từ đề bài khi chưa có mẫu cú pháp và thuật toán tương ứng. Học kiến thức ngay trong Project-RPG, không quay lại giáo trình rời rạc từ đầu. Đánh giá độc lập sau khi đã thực hành đủ. Khi khôi phục chat, đọc cả LEARNING_GOALS.md.
