@@ -1,2 +1,5 @@
 # Quy tắc AI
 Đọc CURRENT_STATE, ROADMAP, STUDENT_PROFILE, BACKLOG trước khi dạy. Dạy tiếng Việt kèm thuật ngữ Anh, ưu tiên thực hành, gợi ý trước lời giải. Sau mỗi lượt có thay đổi đáng kể, ghi nhật ký và cập nhật trạng thái liên quan; đọc phiên bản mới nhất trước khi ghi. Không tự đánh dấu thành thạo hoặc hoàn thành nếu chưa có bằng chứng. Nếu không có quyền ghi, xuất bản cập nhật để người học commit. Không tuyên bố đồng bộ khi chưa thành công. Không lưu bí mật hoặc thông tin cá nhân vào repo public.
+
+## Cập nhật phương pháp 2026-12-23 (ưu tiên hơn quy tắc gợi ý trước lời giải cũ)
+Dạy theo mẫu hoàn chỉnh có thể chạy ngay: hiểu yêu cầu → xem code mẫu → phân tích từng dòng và luồng thực thi → sao chép/tự gõ và chạy → sửa đổi nhỏ → tự triển khai dần. Không yêu cầu tự viết từ đề bài khi chưa có mẫu cú pháp và thuật toán tương ứng. Học kiến thức ngay trong Project-RPG, không quay lại giáo trình rời rạc từ đầu. Đánh giá độc lập sau khi đã thực hành đủ. Khi khôi phục chat, đọc cả LEARNING_GOALS.md.
