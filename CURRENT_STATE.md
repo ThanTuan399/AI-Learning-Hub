@@ -7,3 +7,6 @@ Hệ thống lưu trữ: AI-Learning-Hub đã khởi tạo. Cần thử chuyển
 ## Cập nhật phương pháp 2026-12-23 (ưu tiên hơn quy tắc gợi ý trước lời giải cũ)
 Dạy theo mẫu hoàn chỉnh có thể chạy ngay: hiểu yêu cầu → xem code mẫu → phân tích từng dòng và luồng thực thi → sao chép/tự gõ và chạy → sửa đổi nhỏ → tự triển khai dần. Không yêu cầu tự viết từ đề bài khi chưa có mẫu cú pháp và thuật toán tương ứng. Học kiến thức ngay trong Project-RPG, không quay lại giáo trình rời rạc từ đầu. Đánh giá độc lập sau khi đã thực hành đủ. Khi khôi phục chat, đọc cả LEARNING_GOALS.md.
 TASK-001: đã cung cấp mẫu hoàn chỉnh, bước tiếp theo chạy mẫu và sửa đổi nhỏ; chưa xác nhận kết quả.
+
+## 2026-12-23 — Tiến độ mới nhất
+TASK-001: chức năng hiển thị đã có kết quả chạy; kiểm tra type(), Git và review mã nguồn còn mở. TASK-002: đã giới thiệu input(), int(), float() và cung cấp mẫu tại lessons/002-character-creation.md. Tiếp theo chạy mẫu và biến đổi damage, speed. Chưa đánh giá thành thạo.
