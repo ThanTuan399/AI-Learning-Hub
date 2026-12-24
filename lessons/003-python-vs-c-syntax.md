@@ -1,0 +1,2 @@
+# Python và C: dấu chấm phẩy và thụt lề
+Câu hỏi: Python có cần dấu ; như C không? Python không bắt buộc ; cuối câu lệnh đơn giản; xuống dòng thường kết thúc câu lệnh. Dấu ; có thể phân cách nhiều câu lệnh đơn giản trên cùng dòng, nhưng PEP 8 ưu tiên mỗi câu lệnh một dòng. Ví dụ hp = 100; damage = 25; print(hp - damage) cho 75. Python dùng dấu : và thụt lề để xác định khối if, thay vì ngoặc nhọn như C. Khuyến nghị 4 dấu cách mỗi cấp. Liên hệ TASK-004 Life & Death; TASK-003 vẫn chưa xác nhận thực hành.
