@@ -51,3 +51,6 @@ else:
     print("Tình trạng kẻ địch: Đã chết")
 ```
 Hoặc biểu thức điều kiện (kiến thức bổ sung): `status = "Còn sống" if Live_enemy else "Đã chết"`. Không đổi Live_enemy thành chuỗi. Đã xác nhận một ca 100 HP/100 damage qua output người học; kiểm thử thêm 100/25 và 100/150.
+
+### Review tiếp — print nhiều đối số, if không bắt buộc else
+`print("đã chết", Live_enemy)` in cả văn bản và bool. Dùng `print("Tình trạng kẻ địch: Đã chết")` nếu chỉ muốn nhãn. `if Live_enemy == True:` đúng, có thể rút gọn `if Live_enemy:`. Khối đầu kiểm tra HP không cần else nếu chỉ in tên địch thừa; xét mẫu một lượt với trạng thái ban đầu True. Vẫn kiểm thử 100/25, 100/100, 100/150.
