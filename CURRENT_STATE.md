@@ -16,3 +16,6 @@ TASK-002 đã chạy chức năng nhập và hiển thị; quiz 4/4; nhập dama
 
 ## 2026-12-29 — Tiếp tục Python qua Project-RPG
 TASK-003 vẫn chưa có bằng chứng chạy. Đã giới thiệu TASK-004 Life & Death (if/else), ôn phép trừ sát thương, điều kiện <= 0, cập nhật trạng thái Boolean và giới hạn HP về 0. Mẫu độc lập và hướng tích hợp tại lessons/004-life-and-death.md. Bước tiếp theo: chạy ba ca kiểm thử và review kết quả; không đánh dấu thành thạo hoặc hoàn thành trước khi có bằng chứng. Sau review mới chuyển vòng lặp chiến đấu.
+
+## 2026-12-29 — Review TASK-003/004
+Đã nhận code và output một ca HP=100, damage=100: HP cuối=0, biến Boolean trạng thái=False. Logic trừ máu, if/else và cập nhật trạng thái đúng trong ca này. Đã giải thích phân biệt bool và chuỗi hiển thị, dùng if/else để chuyển trạng thái thành nhãn. Còn cần xác minh ca sống và sát thương vượt HP, chạy lại nhãn; chưa xác nhận hoàn thành toàn bộ.

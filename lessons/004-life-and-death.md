@@ -41,3 +41,13 @@ Mẫu độc lập có thể chạy trong battle_test.py. Sau đó sao chép mai
 |25|25|0|False|
 |10|25|0|False|
 Thực hành: chạy ba trường hợp, gửi code hoặc output và giải thích vì sao dùng <= 0 thay vì == 0. Sau đó review rồi mới mở rộng phản công/vòng lặp chiến đấu.
+
+## Review: trạng thái Boolean và văn bản hiển thị
+Khi print trực tiếp biến bool, Python in True/False. Giữ biến bool cho logic; chuyển thành nhãn ở lúc hiển thị:
+```python
+if Live_enemy:
+    print("Tình trạng kẻ địch: Còn sống")
+else:
+    print("Tình trạng kẻ địch: Đã chết")
+```
+Hoặc biểu thức điều kiện (kiến thức bổ sung): `status = "Còn sống" if Live_enemy else "Đã chết"`. Không đổi Live_enemy thành chuỗi. Đã xác nhận một ca 100 HP/100 damage qua output người học; kiểm thử thêm 100/25 và 100/150.
