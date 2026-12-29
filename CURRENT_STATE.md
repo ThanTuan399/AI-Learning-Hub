@@ -13,3 +13,6 @@ TASK-001: chức năng hiển thị đã có kết quả chạy; kiểm tra type
 
 ## Tiến độ mới nhất — TASK-003
 TASK-002 đã chạy chức năng nhập và hiển thị; quiz 4/4; nhập damage/speed và Git chưa xác nhận. TASK-003 bắt đầu: đọc lessons/003-damage-calculator.md, nối mẫu tấn công vào chương trình hiện tại, chạy và sửa đổi. Chưa xác nhận kết quả TASK-003.
+
+## 2026-12-29 — Tiếp tục Python qua Project-RPG
+TASK-003 vẫn chưa có bằng chứng chạy. Đã giới thiệu TASK-004 Life & Death (if/else), ôn phép trừ sát thương, điều kiện <= 0, cập nhật trạng thái Boolean và giới hạn HP về 0. Mẫu độc lập và hướng tích hợp tại lessons/004-life-and-death.md. Bước tiếp theo: chạy ba ca kiểm thử và review kết quả; không đánh dấu thành thạo hoặc hoàn thành trước khi có bằng chứng. Sau review mới chuyển vòng lặp chiến đấu.
