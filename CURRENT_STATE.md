@@ -21,3 +21,6 @@ TASK-003 vẫn chưa có bằng chứng chạy. Đã giới thiệu TASK-004 Lif
 Đã nhận code và output một ca HP=100, damage=100: HP cuối=0, biến Boolean trạng thái=False. Logic trừ máu, if/else và cập nhật trạng thái đúng trong ca này. Đã giải thích phân biệt bool và chuỗi hiển thị, dùng if/else để chuyển trạng thái thành nhãn. Còn cần xác minh ca sống và sát thương vượt HP, chạy lại nhãn; chưa xác nhận hoàn thành toàn bộ.
 
 - TASK-004 review tiếp: người học đã tự thêm if/else để hiển thị nhãn; output ca HP=100, damage=100 là `đã chết False`. Logic đúng; cần bỏ đối số bool khỏi print, bỏ else dư chỉ in tên địch. Cần chạy lại nhãn và kiểm thử ca sống, sát thương vượt HP trước khi xác nhận hoàn thành.
+
+## 2027-01-01 — Checkpoint chuyển AI
+Đã kiểm tra repository và lập [HANDOFF.md](HANDOFF.md). Bản code cuối đã bỏ else dư nhưng vẫn in `đã chết False` vì đối số Live_enemy trong print; chưa có output mới sau sửa. Bước tiếp theo kiểm thử 25/100/150 rồi TASK-005. Không đánh dấu hoàn thành hoặc thành thạo. Quyền AI mới chưa xác nhận.
